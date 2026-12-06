@@ -136,6 +136,12 @@ Production **FinOps & Observability** automation runbooks: non-prod VM shutdown 
 
 ## 2. Multi-Region Networking & Zero Trust Security
 
+<div align="center">
+  <img src="assets/multi-region-architecture.jpg" alt="Multi-Region Azure Landing Zone Architecture (India & USA)" width="100%" />
+</div>
+
+<br/>
+
 ```mermaid
 flowchart TB
     Users["Users"] --> FD["Azure Front Door"]
