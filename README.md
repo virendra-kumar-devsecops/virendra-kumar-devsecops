@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Waving Gradient Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E1B4B,100:00D2FF&height=210&section=header&text=VIRENDRA%20KUMAR&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20DevSecOps%20Engineer%20%7C%20Cloud%20Solutions%20Architect&descSize=18&descAlignY=60&font=Outfit&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E1B4B,100:00D2FF&height=210&section=header&text=VIRENDRA%20KUMAR&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20DevSecOps%20Engineer&descSize=18&descAlignY=60&font=Outfit&animation=twinkling" width="100%" />
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://git.io/typing-svg">
