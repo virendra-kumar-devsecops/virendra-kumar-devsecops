@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Waving Gradient Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E1B4B,100:00D2FF&height=210&section=header&text=VIRENDRA%20KUMAR&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20DevSecOps%20Engineer&descSize=18&descAlignY=60&font=Outfit&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E1B4B,100:00D2FF&height=210&section=header&text=VIRENDRA%20KUMAR&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20Azure%20DevSecOps%20Engineer&descSize=18&descAlignY=60&font=Outfit&animation=twinkling" width="100%" />
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1000&color=00D2FF&center=true&vCenter=true&width=750&lines=Senior+DevSecOps+Engineer+%7C+Cloud+Solutions+Architect;Enterprise+Azure+Landing+Zone+%26+Zero+Trust+Architect;Multi-Cloud+Migration+%26+AI+Orchestrator+Specialist" alt="Typing SVG Line 1" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1000&color=00D2FF&center=true&vCenter=true&width=750&lines=Senior+Azure+DevSecOps+Engineer+%7C+Cloud+Solutions+Architect;Enterprise+Azure+Landing+Zone+%26+Zero+Trust+Architect;Multi-Cloud+Migration+%26+AI+Orchestrator+Specialist" alt="Typing SVG Line 1" />
 </a>
 <br/>
 <a href="https://git.io/typing-svg">
