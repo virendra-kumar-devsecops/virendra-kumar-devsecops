@@ -128,6 +128,12 @@ Production **FinOps & Observability** automation runbooks: non-prod VM shutdown 
 
 ## 1. Governance, Hierarchy & Identity Management
 
+<div align="center">
+  <img src="assets/landing-zone-mindmap.png" alt="Azure Landing Zone Hierarchy, IAM, Governance & Core Pillars" width="100%" />
+</div>
+
+<br/>
+
 | Domain | Implementation Standard |
 | :--- | :--- |
 | **Hierarchy Setup** | Simple & Enterprise **Hub-and-Spoke** Landing Zone |
